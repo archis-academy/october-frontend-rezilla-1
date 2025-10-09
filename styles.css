@@ -5,10 +5,9 @@
   align-items: center;
   gap: 10px;
 }
-section {
-  padding: 15px 240px;
-}
+
 .navbar-container {
+  padding: 15px 72px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -41,11 +40,17 @@ section {
   padding: 15px 25px;
   border-radius: 50px;
 }
+#navbar-box-3 {
+  gap: 40px;
+}
 #navbar-box-4 {
   display: none;
 }
-
+#modal {
+  margin: 0%;
+}
 .modal {
+  margin: 0%;
   padding: 20px;
   position: fixed;
   inset: 0;
@@ -60,7 +65,7 @@ section {
   right: 0%;
   top: 0%;
   padding: 20px;
-  width: min(300px, 80vw);
+  width: min(300px, 60vw);
   height: 100%;
 }
 .modal-close,
@@ -69,16 +74,20 @@ section {
   flex-direction: column; /* linkleri alt alta diz */
   align-items: flex-end; /* sağa hizala */
 }
+.modal-close {
+  margin-bottom: 70px;
+}
 .modal-links {
   gap: 60px;
-  margin: 70px 20px;
+  margin: 0 20px;
 }
 .modal-button {
-  margin-top: 100px;
   display: flex;
   flex-direction: column; /* linkleri alt alta diz */
-  align-items: center; /* sağa hizala */
+  margin: 0 auto;
+  align-items: center;
   gap: 20px;
+  width: 100%;
 }
 
 .modal-button a {
@@ -105,9 +114,10 @@ section {
   .navbar-box {
     gap: 5px;
   }
-  section {
-  padding: 15px 30px;
-}
+
+  .navbar-container {
+    padding: 20px;
+  }
 }
 @media (max-width: 768px) {
   #navbar-box-3,
