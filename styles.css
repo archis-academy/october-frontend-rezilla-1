@@ -1,3 +1,5 @@
+@import url("./reset.css");
+
 section {
   padding: 40px;
 }
@@ -93,6 +95,16 @@ section {
   position: relative;
   bottom: 4%;
   left: 5%;
+}
+
+.primary-button {
+}
+
+.secondary-button {
+}
+
+.primary-button,
+.secondary-button {
 }
 
 @media (max-width: 1024px) {

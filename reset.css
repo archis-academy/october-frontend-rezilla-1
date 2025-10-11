@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color:#4361EE;
+  --secondary-color: #808080;
+  --dark-color:#2B2B2B;
+
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
