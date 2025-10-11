@@ -3,15 +3,22 @@
 }
 
 :root {
-  --primary-color:#4361EE;
-  --secondary-color: #808080;
-  --dark-color:#2B2B2B;
-
+  --Text-Color-dark: #0b090a;
+  --text-color-2: #2b2b2b;
+  --text-color-3: #808080;
+  --primary-color: #3a0ca3;
+  --secondary-color: #4361ee;
 }
 body {
   font-family: "Poppins", sans-serif;
+  margin: 0%;
+  padding: 0%;
 }
 
-a{
-    text-decoration: none;
+a {
+  text-decoration: none;
+}
+
+section {
+  padding: 0 72px;
 }
