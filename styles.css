@@ -325,3 +325,66 @@
   background-color: var(--primary-color);
   padding: 19px 30px;
 }
+/* HEADER FRAME */
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%px;
+  height: 40px;
+  background: #3a0ca3;
+  color: #ffffff;
+  padding: 12px 240px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-sizing: border-box;
+  opacity: 1;
+  margin: 0 auto;
+}
+
+/* SOL TARAF (Adres) */
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.address-text {
+  font-weight: 400;
+  font-size: 13.3px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+/* SAĞ TARAF (Telefon + Mail) */
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.phone-text,
+.email-text {
+  font-weight: 400;
+  font-size: 13.3px;
+  line-height: 22px;
+  text-align: right;
+  letter-spacing: 0%;
+}
+
+/* ICON */
+.icon {
+  width: 18px;
+  height: 18px;
+}
+/* 600px altına düşünce gizle */
+@media (max-width: 600px) {
+  .top-header {
+    display: none;
+  }
+}
