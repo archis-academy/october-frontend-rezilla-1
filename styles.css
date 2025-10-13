@@ -99,10 +99,11 @@
   align-items: center;
   gap: 20px;
   width: 100%;
+  font-size: 16px;
 }
 
 .modal-button a {
-  width: 80%;
+  width: 130%;
   display: flex;
   justify-content: center;
 }
@@ -118,8 +119,9 @@
 
 .apply-base-box-right {
   width: 60%;
+  height: 850px;
   display: flex;
-  gap: 20px;
+  gap: 30px;
 }
 
 .apply-base-box {
@@ -180,13 +182,13 @@
 
 .apply-base-box-img-1 {
   width: 100%;
-  height: 80%;
+  height: 70%;
   position: relative;
-  top: 20%;
+  top: 15%;
 }
 .apply-base-box-img-2 {
   width: 100%;
-  height: 50%;
+  height: 40%;
 }
 .apply-base-box-img-3 {
   width: 100%;
@@ -200,8 +202,8 @@
 
 .real-estate-text {
   position: absolute;
-  top: -14%;
-  left: -25%;
+  top: -11%;
+  left: -14%;
 }
 .ellipse {
   position: relative;
@@ -243,12 +245,10 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 100%px;
+  width: 100%;
   height: 40px;
   background: #3a0ca3;
   color: #ffffff;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  box-sizing: border-box;
   opacity: 1;
   margin: 0 auto;
   padding: 15px 72px;
@@ -295,12 +295,6 @@
   width: 18px;
   height: 18px;
 }
-/* 600px altına düşünce gizle */
-@media (max-width: 600px) {
-  .top-header {
-    display: none;
-  }
-}
 
 @media (max-width: 1440px) {
   section {
@@ -308,6 +302,10 @@
   }
 }
 @media (max-width: 1024px) {
+  .apply-base-box-right-right {
+    position: relative;
+    top: -5%;
+  }
   .navbar-box {
     gap: 5px;
   }
@@ -324,7 +322,7 @@
   .apply-base-box-img-1 {
     width: 100%;
     height: 85%;
-    top: 7%;
+    top: 10%;
   }
   .apply-base-box-img-2 {
     width: 100%;
@@ -342,24 +340,25 @@
   }
   .apply-base-box-left,
   .apply-base-box-right {
+    z-index: -2;
     width: 100%;
     max-width: 100%;
     margin: 0 auto; /* block ortalama */
     box-sizing: border-box;
-    padding: 0;
-    margin: 0;
     gap: 20px;
+    position: relative;
   }
   .apply-base-box-left {
     display: contents;
   }
   .apply-base-box-right {
+    height: auto;
     order: 1;
   }
   .donec-div {
     order: 2;
     width: 100%;
-    margin: 16px auto 0;
+    margin: 0 auto 0;
   }
   .apply-base-header {
     margin: 0%;
@@ -378,8 +377,7 @@
     padding: 30px;
   }
 }
-
-@media (max-width: 768px) {
+@media (max-width: 850px) {
   #navbar-box-3,
   #navbar-box-1 {
     display: none;
@@ -387,4 +385,25 @@
   #navbar-box-4 {
     display: flex;
   }
+  .top-header {
+    display: none;
+  }
 }
+@media (max-width: 768px) {
+  .apply-base-box-img-1,
+  .apply-base-box-img-2,
+  .apply-base-box-img-3 {
+    border-radius: 20px;
+  }
+  .apply-base-box-img-1 {
+    top: 10%;
+  }
+}
+@media (max-width: 368px) {
+ #add-listing-link {
+  padding: 15px 10px;
+
+}
+}
+
+
