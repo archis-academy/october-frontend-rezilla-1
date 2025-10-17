@@ -131,13 +131,18 @@
 
 .apply-base-box-left {
   width: 35%;
+  display: grid;
+  gap: 30px;
 }
 .apply-base-first-header {
   color: #4361ee;
   font-size: 19.4px;
   letter-spacing: 0.15em;
+  margin: 0%;
+  margin-top: 20px;
 }
 .apply-base-header {
+  margin: 0%;
   font-size: 40px;
   line-height: 47px;
   font-weight: 600;
@@ -147,7 +152,7 @@
   color: #808080;
   line-height: 26px;
   font-weight: 400;
-  margin-bottom: 40px;
+  margin: 0%;
 }
 
 .donec-div {
@@ -295,6 +300,36 @@
   width: 18px;
   height: 18px;
 }
+.listing-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.listing-content {
+  display: grid;
+  gap: 30px;
+  max-width: 500px;
+}
+.purple-button-outline {
+  color: var(--primary-color);
+  background-color: rgba(255, 255, 255, 1);
+  border: 1px solid #3a0ca3;
+  border-radius: 30px;
+  padding: 19px 30px;
+}
+
+.purple-button {
+  color: rgba(255, 255, 255, 1);
+  background-color: #3a0ca3;
+  border: 1px solid rgba(255, 255, 255, 1);
+  border-radius: 30px;
+  padding: 19px 30px;
+  cursor: pointer;
+}
+
+.purple-button:hover {
+  background-color: white !important;
+}
 
 @media (max-width: 1440px) {
   section {
@@ -302,6 +337,10 @@
   }
 }
 @media (max-width: 1024px) {
+  section {
+    padding: 30px;
+  }
+
   .apply-base-box-right-right {
     position: relative;
     top: -5%;
@@ -360,9 +399,6 @@
     width: 100%;
     margin: 0 auto 0;
   }
-  .apply-base-header {
-    margin: 0%;
-  }
 
   .ellipse,
   .real-estate-text {
@@ -388,6 +424,20 @@
   .top-header {
     display: none;
   }
+  .listing-content {
+    width: 100%;
+    max-width: none;
+  }
+  .listing-button {
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+  }
+  .listing-container {
+    display: grid;
+    justify-content: center;
+    gap: 30px;
+  }
 }
 @media (max-width: 768px) {
   .apply-base-box-img-1,
@@ -400,10 +450,7 @@
   }
 }
 @media (max-width: 368px) {
- #add-listing-link {
-  padding: 15px 10px;
-
+  #add-listing-link {
+    padding: 15px 10px;
+  }
 }
-}
-
-
