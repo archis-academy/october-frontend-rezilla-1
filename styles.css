@@ -330,6 +330,11 @@
 .purple-button:hover {
   background-color: white !important;
 }
+.listing-button {
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+}
 
 @media (max-width: 1440px) {
   section {
