@@ -134,6 +134,7 @@
   width: 35%;
 }
 .purple-header {
+  margin: 0%;
   color: #4361ee;
   font-size: 19.4px;
   letter-spacing: 0.15em;
@@ -299,10 +300,14 @@
 }
 .hero-section {
   position: relative;
+  z-index: auto;
+  align-items: center;
+  justify-content: space-between;
   display: flex;
   overflow: hidden;
   gap: 15%;
   margin-top: 100px;
+  padding-bottom: 100px;
 }
 
 .background-hero {
@@ -314,28 +319,33 @@
 }
 .left-hero-top-div {
   padding-right: 50px;
+  display: grid;
+  gap: 30px;
 }
 .left-hero {
-  width: 40%;
+  flex-basis: 60%;
 }
 .left-hero-header {
   font-size: 57px;
   color: var(--Text-Color-dark);
   font-weight: 600;
   line-height: 65px;
+  margin: 0%;
 }
 #left-hero-green-text {
-  margin-right: 40px;
+  margin: 0%;
+}
+.input-divs {
+  display: grid;
+  gap: 30px;
 }
 .right-hero {
-  width: 40%;
-  margin-top: 40px;
+  flex-basis: 40%;
 }
 .sale-rent {
   border-bottom: 1.5px solid rgba(170, 170, 170, 1);
   display: flex;
   justify-content: space-around;
-  margin-bottom: 60px;
 }
 .sale-rent a {
   padding: 20px;
@@ -344,16 +354,20 @@
   background-color: rgba(255, 255, 255, 1);
   border-radius: 20px;
   padding: 20px 0px;
+  box-shadow: 10px 30px 50px rgba(0, 0, 0, 0.15);
 }
-.hero-inputs input {
-  display: block;
+.hero-inputs {
+  padding: 40px 0px;
+  gap: 60px;
+  display: grid;
 }
+
 .sale-link {
   border-bottom: 2px solid #3a0ca3;
 }
 .input-div {
   width: 100%;
-  margin: 30px 20px;
+  margin: 0 20px;
 }
 
 .input-div input {
@@ -369,6 +383,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  margin: 20px 0px 0px 0px;
 }
 .search-button {
   display: flex;
@@ -401,6 +416,7 @@
   flex-direction: column;
   gap: 11px;
   width: 100%;
+  height: auto;
   position: relative;
 }
 
@@ -730,9 +746,14 @@
   }
 }
 @media (max-width: 1024px) {
+  .hero-login {
+
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.15);
+}
   .trending-container-header h1 {
     font-size: 32px;
-}
+  }
+
   .trending-container {
     width: 100%;
 
@@ -761,6 +782,9 @@
   .right-hero,
   .left-hero {
     width: 100%;
+  }
+  .left-hero {
+    margin-bottom: 60px;
   }
   .donec-div-bottom h1 {
     font-size: 16px;
@@ -792,7 +816,7 @@
     position: relative;
     display: block;
     margin-top: 60px;
-    padding: 0px 30px;
+    padding: 30px;
   }
   .apply-base-box-right-right {
     position: relative;
@@ -894,15 +918,24 @@
   .apply-base-box-img-1 {
     top: 10%;
   }
+  .carousel-container {
+    width: 90%;
+  }
 }
 @media (max-width: 600px) {
   .blog-carousel-container {
     max-width: 350px;
   }
+  .carousel-container {
+    width: 85%;
+  }
 }
 @media (max-width: 368px) {
   .blog-carousel-container {
     max-width: 250px;
+  }
+  .carousel-container {
+    width: 70%;
   }
   #add-listing-link {
     padding: 15px 10px;
