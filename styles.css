@@ -518,12 +518,246 @@
   border-radius: 10px;
 }
 
+.trending-container {
+  width: 100%;
+  background-color: #3a0ca3;
+  display: grid;
+  color: rgba(255, 255, 255, 1);
+  justify-content: center;
+  align-items: center;
+  padding: 100px 160px;
+}
+.trending-section {
+  padding: 0%;
+}
+.trending-container-header * {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.trending-container-header p {
+  font-size: 20px;
+}
+.trending-container-header h1 {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.blog-carousel-container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 100%;
+  max-width: 1120px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.blog-carousel-container input[type="radio"] {
+  display: none;
+}
+
+.blog-dot-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.blog-dot-container > label {
+  width: 70px;
+  height: 4px;
+  background-color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  opacity: 0.3;
+}
+
+.blog-slide-container {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.blog-carousel-item-container {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+/* Benzersiz ID'lere göre CSS seçicileri güncellendi */
+#blog-slide1:checked ~ .blog-slide-container > .blog-carousel-item-container {
+  transform: translateX(0%);
+}
+#blog-slide2:checked ~ .blog-slide-container > .blog-carousel-item-container {
+  transform: translateX(-100%);
+}
+#blog-slide3:checked ~ .blog-slide-container > .blog-carousel-item-container {
+  transform: translateX(-200%);
+}
+
+/* Benzersiz arrow class'larına göre CSS seçicileri güncellendi */
+#blog-slide1:checked ~ .blog-arrow-image-2,
+#blog-slide1:checked ~ .blog-arrow-image-3 {
+  display: none;
+}
+
+#blog-slide2:checked ~ .blog-arrow-image-1,
+#blog-slide2:checked ~ .blog-arrow-image-3 {
+  display: none;
+}
+
+#blog-slide3:checked ~ .blog-arrow-image-1,
+#blog-slide3:checked ~ .blog-arrow-image-2 {
+  display: none;
+}
+
+/* Benzersiz dot class'larına göre CSS seçicileri güncellendi */
+#blog-slide1:checked ~ .blog-dot-container > label:nth-child(1) {
+  opacity: 1;
+}
+#blog-slide2:checked ~ .blog-dot-container > label:nth-child(2) {
+  opacity: 1;
+}
+#blog-slide3:checked ~ .blog-dot-container > label:nth-child(3) {
+  opacity: 1;
+}
+
+.blog-carousel-item {
+  position: relative;
+  min-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 0 10px;
+}
+
+/* Kart stilleri (Bunlar zaten benzersizdi, çakışmaz) */
+.slide-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  color: #fff;
+}
+
+.blog-card {
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+}
+
+.card-image-wrapper {
+  position: relative;
+}
+
+.card-image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+  display: block;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.date-badge {
+  position: absolute;
+  gap: 0px;
+  display: grid;
+  top: 0;
+  left: 30px;
+  background: rgba(255, 255, 255, 1);
+  border-radius: 0 0 10px 10px;
+  padding: 10px;
+  text-align: center;
+  line-height: 1;
+  box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.25);
+}
+
+.date-day {
+  font-size: 19.4px;
+  display: block;
+  color: rgba(43, 43, 43, 1);
+}
+
+.date-month {
+  font-weight: 400;
+  display: block;
+  color: rgba(128, 128, 128, 1);
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  font-size: 27.6px;
+  margin: 0 0 10px 0;
+  color: rgba(255, 255, 255, 1);
+  font-weight: 500;
+}
+
+.card-content p {
+  color: rgba(212, 212, 212, 1);
+  margin: 0 0 15px 0;
+  font-weight: 400;
+  flex-grow: 1;
+}
+
+.card-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin-left: auto;
+  transition: transform 0.3s ease;
+  margin-top: 20px;
+}
+.card-arrow:hover {
+  transform: translateX(5px);
+}
+
 @media (max-width: 1440px) {
   section {
     padding: 15px 72px;
   }
 }
+@media (max-width: 1200px) {
+  .blog-carousel-container {
+    max-width: 1000px;
+  }
+}
 @media (max-width: 1024px) {
+  .trending-container-header h1 {
+    font-size: 32px;
+}
+  .trending-container {
+    width: 100%;
+
+    padding: 50px 80px;
+  }
+  .blog-carousel-container {
+    padding: 20px;
+    width: 550px;
+  }
+  .slide-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 500px;
+    min-height: 80%;
+  }
+  .blog-carousel-left-arrow,
+  .blog-carousel-right-arrow {
+    top: 35%;
+  }
+  .blog-dot-container {
+    gap: 10px;
+  }
+  .blog-dot-container > label {
+    width: 70px;
+  }
   .right-hero,
   .left-hero {
     width: 100%;
@@ -661,7 +895,15 @@
     top: 10%;
   }
 }
+@media (max-width: 600px) {
+  .blog-carousel-container {
+    max-width: 350px;
+  }
+}
 @media (max-width: 368px) {
+  .blog-carousel-container {
+    max-width: 250px;
+  }
   #add-listing-link {
     padding: 15px 10px;
   }
