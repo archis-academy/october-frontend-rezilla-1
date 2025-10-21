@@ -316,6 +316,13 @@
   border: 1px solid #3a0ca3;
   border-radius: 30px;
   padding: 19px 30px;
+  cursor: pointer;
+}
+.purple-button-outline:hover {
+  color: #fff;
+  background-color: #3a0ca3;
+  border: 1px solid #fff;
+  transition: all 0.3s ease;
 }
 
 .purple-button {
@@ -329,6 +336,9 @@
 
 .purple-button:hover {
   background-color: white !important;
+  color: #3a0ca3;
+  transition: all 0.3s ease;
+  border: 1px solid #3a0ca3;
 }
 .listing-button {
   justify-content: center;
