@@ -418,6 +418,8 @@
   justify-content: center;
   margin-top: 50px;
   padding: 50px 72px;
+  max-width: 1570px;
+  margin: auto;
 }
 .services-container {
   display: grid;
@@ -485,7 +487,7 @@
     margin-bottom: 0%;
   }
   .service-card-content p {
-    font-size:13.3px ;
+    font-size: 13.3px;
   }
   .serices-header h2 {
     font-size: 16px;
