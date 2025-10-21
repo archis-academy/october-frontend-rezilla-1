@@ -534,3 +534,142 @@
     padding: 15px 10px;
   }
 }
+
+/* eren footer-section start */
+/* footer item1 */
+.footer-wrapper{
+  width: 100%;
+  background-color: #4361EE1A;
+
+}
+.footer-section{
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 100px 0;
+  gap: 20px;
+
+}
+.logo-container{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+
+}
+.logo-container img{
+  background-color: #3A0CA3;
+  border-radius: 50%;
+  padding: 10px;
+}
+.footer-item1{
+  max-width: 197px;
+  width: 100%;
+  height: 229px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.mail-container,.number-container{
+ display: flex;
+ align-items: center;
+}
+.logo-container-bottom{
+  height: 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* footer item2-3*/
+.footer-item2 h4,.footer-item3 h4,.media-title{
+  color: #0B090A;
+font-family: "Poppins","sans-serif";
+font-weight: 500;
+font-style: Medium;
+line-height: 100%;
+letter-spacing: 0%;
+padding-left: 10px;
+padding-right: 10px;
+
+}
+.footer-item2 li,.footer-item3 li{
+  list-style: none;
+  font-family: "Poppins";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+padding: 10px;
+cursor: pointer;
+
+}
+.footer-form{
+  display: flex;
+  background-color: #FFFFFF;
+  justify-content: space-between;
+  border-radius: 30px;
+  padding: 5px 5px 5px 10px;
+
+
+
+}
+.footer-form input{
+  border: none;
+  outline: none;
+  background: transparent;
+
+
+
+}
+.footer-form input::placeholder{
+  font-family: "Poppins";
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+color: #AAAAAA;
+
+}
+.submit-arrow-btn{
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background-color: #3A0CA3;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+.follow-us{
+  padding-left: 0;
+}
+
+@media(max-width:900px){
+  .footer-section{
+    gap: 50px;
+    max-width: 500px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+    align-items: start;
+justify-content: start;
+  }
+  
+  .footer-item{
+    padding-left: 0;
+
+  }
+
+  
+}
+@media(max-width:500px){
+  .footer-section{
+justify-content: start;
+gap: 20px;
+
+  }
+  
+}
+/* eren footer-section end */
