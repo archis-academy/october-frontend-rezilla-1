@@ -298,16 +298,19 @@
   width: 18px;
   height: 18px;
 }
+
+.hero-container {
+  padding: 0 72px;
+}
+
 .hero-section {
   position: relative;
   z-index: auto;
   align-items: center;
   justify-content: space-between;
   display: flex;
-  overflow: hidden;
   gap: 15%;
-  margin-top: 100px;
-  padding-bottom: 100px;
+  padding: 116px 72px;
 }
 
 .background-hero {
@@ -316,6 +319,13 @@
   width: 100%;
   height: 100%;
   z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(76, 201, 240, 0) 0%,
+    rgba(67, 97, 238, 0.3) 100%
+  );
+  border-bottom-right-radius: 800px;
+  border-bottom-left-radius: 800px;
 }
 .left-hero-top-div {
   padding-right: 50px;
@@ -747,9 +757,8 @@
 }
 @media (max-width: 1024px) {
   .hero-login {
-
-  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.15);
-}
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.15);
+  }
   .trending-container-header h1 {
     font-size: 32px;
   }
