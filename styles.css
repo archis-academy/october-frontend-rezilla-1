@@ -314,7 +314,8 @@
   align-items: center;
   justify-content: space-between;
   display: flex;
-  gap: 15%;
+  flex-wrap: wrap;
+  gap: 150px;
   padding: 116px 72px;
 }
 
@@ -333,12 +334,12 @@
   border-bottom-left-radius: 800px;
 }
 .left-hero-top-div {
-  padding-right: 50px;
   display: grid;
   gap: 30px;
 }
 .left-hero {
-  flex-basis: 60%;
+  flex: 3;
+  min-width: 400px;
 }
 .left-hero-header {
   font-size: 57px;
@@ -355,7 +356,8 @@
   gap: 30px;
 }
 .right-hero {
-  flex-basis: 40%;
+  flex: 3;
+  min-width: 400px;
 }
 .sale-rent {
   border-bottom: 1.5px solid rgba(170, 170, 170, 1);
@@ -663,16 +665,18 @@
 
 /* Kart stilleri (Bunlar zaten benzersizdi, çakışmaz) */
 .slide-content {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
   gap: 50px;
   color: #fff;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .blog-card {
   display: flex;
   gap: 30px;
   flex-direction: column;
+  max-width: 320px;
 }
 
 .card-image-wrapper {
@@ -862,6 +866,110 @@
   color: rgba(43, 43, 43, 1);
   font-weight: 500;
 }
+.property-listing-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.property-listing-card {
+  flex: 1;
+  gap: 30px;
+  height: auto;
+  display: grid;
+  align-items: center;
+}
+.property-listing-card * {
+  margin: 0%;
+}
+.listing-image {
+  width: 100%;
+  min-width: 340px;
+  height: 340px;
+  border-radius: 30px;
+  object-fit: cover;
+}
+.listing-card-contents {
+  display: grid;
+  gap: 20px;
+}
+.listing-card-contents h3 {
+  font-weight: 600;
+  font-size: 27.6px;
+  line-height: 100%;
+  color: rgba(43, 43, 43, 1);
+}
+.listing-card-contents h4 {
+  font-weight: 500;
+  font-size: 19.4px;
+  line-height: 100%;
+  color: rgba(43, 43, 43, 1);
+}
+.listing-card-contents p {
+  font-weight: 400;
+  color: rgba(128, 128, 128, 1);
+  line-height: 26px;
+}
+.listing-card-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.listing-card-icons-prop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.listing-card-icons-prop p {
+  color: rgba(43, 43, 43, 1);
+  font-weight: 400;
+  white-space: nowrap;
+}
+.property-listing-card-image {
+  position: relative;
+  border-radius: 30px;
+}
+.listing-span {
+  padding: 10px 24px;
+  border-radius: 20px;
+  display: inline-flex;
+  gap: 10px;
+  position: absolute;
+  bottom: 10%;
+  left: 5%;
+  font-weight: 500;
+}
+.popular {
+  color: rgba(255, 17, 17, 1);
+  background-color: rgba(255, 225, 225, 1);
+  z-index: 21;
+}
+.home {
+  background-color: rgba(215, 238, 255, 1);
+  color: rgba(17, 155, 255, 1);
+}
+.dolar {
+  background-color: rgba(241, 255, 241, 1);
+  color: rgba(0, 206, 58, 1);
+}
+.linear-image {
+  width: 100%;
+  height: 340px;
+}
+.linear-image::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    /* Yukarıdan aşağıya doğru */ rgba(0, 0, 0, 0),
+    /* Başlangıç rengi: %0 opaklıkta siyah (şeffaf) */ rgba(0, 0, 0, 0.4)
+  );
+  border-radius: 30px;
+  z-index: 1;
+}
+
 .services-section {
   display: grid;
   justify-content: center;
@@ -895,10 +1003,13 @@
   display: flex;
   justify-content: center;
   gap: 50px;
+  flex-wrap: wrap;
 }
 .service-card {
   text-align: center;
   padding: 60px;
+  min-width: 400px;
+  max-width: 400px;
   background-color: rgba(255, 255, 255, 1);
   border-radius: 30px;
   box-shadow: 4px 10px 30px 0px rgba(0, 0, 0, 0.03);
@@ -940,99 +1051,22 @@
   section {
     padding: 30px;
   }
-  .service-card-content h4 {
-    font-weight: 500;
-    font-size: 20px;
-    margin-bottom: 0%;
-  }
-  .service-card-content p {
-    font-size: 13.3px;
-  }
-  .serices-header h2 {
-    font-size: 16px;
-  }
-  .serices-header p {
-    font-size: 16px;
-  }
-  .services-cards {
-    display: grid;
-    justify-content: center;
-    gap: 50px;
-  }
-  .hero-login {
-    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.15);
-  }
-  .trending-container-header h1 {
-    font-size: 32px;
-  }
 
-  .trending-container {
-    width: 100%;
-
-    padding: 50px 80px;
-  }
-  .blog-carousel-container {
-    padding: 20px;
-    width: 550px;
-  }
-  .slide-content {
-    grid-template-columns: 1fr;
-    gap: 30px;
-    max-width: 500px;
-    min-height: 80%;
-  }
-  .blog-carousel-left-arrow,
-  .blog-carousel-right-arrow {
-    top: 35%;
-  }
-  .blog-dot-container {
-    gap: 10px;
-  }
-  .blog-dot-container > label {
-    width: 70px;
-  }
-  .right-hero,
-  .left-hero {
-    width: 100%;
-  }
-  .left-hero {
-    margin-bottom: 60px;
-  }
-  .donec-div-bottom h1 {
-    font-size: 16px;
-  }
-  .purple-header {
-    font-size: 16px;
-  }
-  .green-text {
-    font-size: 13px;
-  }
-  .left-hero-bottom-div {
-    position: relative;
-  }
-  .left-hero-header {
-    font-size: 40px;
-    line-height: 47px;
-  }
-  .left-hero-top-div {
-    padding-right: 0;
-  }
-  .ellipse-left-hero {
-    height: 40px;
-    display: flex;
-    position: absolute;
-    top: -30%;
-    left: 10%;
-  }
-  .hero-section {
-    position: relative;
-    display: block;
-    margin-top: 60px;
-    padding: 30px;
-  }
   .apply-base-box-right-right {
     position: relative;
     top: -5%;
+  }
+  .apply-base-first-header {
+    line-height: 1;
+    font-size: 16px;
+  }
+  .apply-base-header {
+    line-height: 1;
+    font-size: 26px;
+  }
+  .apply-base-content {
+    font-size: 13px;
+    line-height: 22px;
   }
   .navbar-box {
     gap: 5px;
@@ -1110,6 +1144,10 @@
   }
 }
 @media (max-width: 850px) {
+  .hero-section {
+    padding: 20px 10px;
+    gap: 50px;
+  }
   .hero-stars-element-section {
     display: block;
     padding: 0%;
@@ -1130,6 +1168,7 @@
     display: none;
   }
   .listing-content {
+    gap: 20px;
     width: 100%;
     max-width: none;
   }
@@ -1162,7 +1201,7 @@
     max-width: 350px;
   }
   .carousel-container {
-    width: 85%;
+    width: 100%;
   }
 }
 @media (max-width: 368px) {
