@@ -304,10 +304,6 @@
   height: 18px;
 }
 
-.hero-container {
-  padding: 0 72px;
-}
-
 .hero-section {
   position: relative;
   z-index: auto;
@@ -339,7 +335,7 @@
 }
 .left-hero {
   flex: 3;
-  min-width: 400px;
+  min-width: 300px;
 }
 .left-hero-header {
   font-size: 57px;
@@ -357,7 +353,7 @@
 }
 .right-hero {
   flex: 3;
-  min-width: 400px;
+  min-width: 300px;
 }
 .sale-rent {
   border-bottom: 1.5px solid rgba(170, 170, 170, 1);
@@ -432,7 +428,7 @@
   display: flex;
   flex-direction: column;
   gap: 11px;
-  width: 100%;
+  min-width: 300px;
   height: auto;
   position: relative;
 }
@@ -884,7 +880,7 @@
 }
 .listing-image {
   width: 100%;
-  min-width: 340px;
+  min-width: 300px;
   height: 340px;
   border-radius: 30px;
   object-fit: cover;
@@ -974,7 +970,7 @@
   display: grid;
   justify-content: center;
   margin-top: 50px;
-  padding: 50px 72px;
+  padding: 0px 72px;
   margin: auto;
 }
 .services-container {
@@ -1008,7 +1004,6 @@
 .service-card {
   text-align: center;
   padding: 60px;
-  min-width: 400px;
   max-width: 400px;
   background-color: rgba(255, 255, 255, 1);
   border-radius: 30px;
