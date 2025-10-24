@@ -1033,6 +1033,58 @@
   font-weight: 400;
   color: rgba(128, 128, 128, 1);
 }
+
+.members-header {
+  text-align: center;
+  display: grid;
+  gap: 30px;
+}
+.members-header * {
+  margin: 0%;
+}
+.members-header p {
+  color: rgba(67, 97, 238, 1);
+  font-size: 19.4px;
+  font-weight: 500;
+  letter-spacing: 5px;
+}
+.members-header h2 {
+  font-size: 40px;
+  font-weight: 600;
+  color: #2b2b2b;
+}
+.members-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  justify-content: space-between;
+  margin: 50px 0px;
+}
+.member {
+  display: grid;
+  justify-content: center;
+  gap: 30px;
+}
+.member * {
+  margin: 0%;
+  text-align: center;
+}
+.member img {
+  border-radius: 120px 40px 40px 40px;
+  max-width: 244px;
+  height: 280px;
+  object-fit: cover;
+}
+
+.member p {
+  color: #4361ee;
+}
+.member h3 {
+  color: #0b090a;
+  font-size: 27px;
+  line-height: 0%;
+  font-weight: 600;
+}
 @media (min-width: 1500px) {
   body {
     margin: 0 100px;
@@ -1055,6 +1107,9 @@
 @media (max-width: 1024px) {
   section {
     padding: 30px;
+  }
+  .members-cards {
+    grid-template-columns: repeat(2, 1fr);
   }
   .hero-stars-content {
     font-size: 16.4px;
@@ -1222,6 +1277,9 @@
   }
   .apply-base-box-img-1 {
     top: 10%;
+  }
+  .members-cards {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 @media (max-width: 600px) {
