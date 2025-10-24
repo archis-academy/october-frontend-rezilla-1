@@ -8,8 +8,15 @@
   gap: 10px;
 }
 
+.frame-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: auto;
+}
+
 .navbar-container {
-  padding: 15px 72px;
+  /* padding: 15px 72px; */
+  padding: 15px 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -250,16 +257,19 @@
 }
 /* HEADER FRAME */
 .top-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   width: 100%;
-  height: 40px;
   background: #3a0ca3;
   color: #ffffff;
   opacity: 1;
   margin: 0 auto;
-  padding: 15px 72px;
+  /* padding: 15px 72px; */
+}
+
+.sub-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
 }
 
 /* SOL TARAF (Adres) */
@@ -976,15 +986,15 @@
   display: grid;
   justify-content: center;
   margin-top: 50px;
-  padding: 0px 72px;
+  /* padding: 0px 72px; */
   margin: auto;
+  background-color: rgba(212, 212, 212, 0.3);
 }
 .services-container {
   display: grid;
   justify-content: center;
   align-items: center;
   gap: 70px;
-  background-color: rgba(212, 212, 212, 0.3);
   padding: 50px 72px;
 }
 .serices-header {
@@ -1010,7 +1020,7 @@
 .service-card {
   text-align: center;
   padding: 60px;
-  max-width: 400px;
+  max-width: 398px;
   background-color: rgba(255, 255, 255, 1);
   border-radius: 30px;
   box-shadow: 4px 10px 30px 0px rgba(0, 0, 0, 0.03);
@@ -1033,14 +1043,10 @@
   font-weight: 400;
   color: rgba(128, 128, 128, 1);
 }
-@media (min-width: 1500px) {
-  body {
-    margin: 0 100px;
-  }
-}
+
 @media (max-width: 1440px) {
   section {
-    padding: 15px 72px;
+    /* padding: 15px 72px; */
   }
   .services-section {
     padding-left: 0;
@@ -1222,6 +1228,15 @@
   }
   .apply-base-box-img-1 {
     top: 10%;
+  }
+
+  .services-container,
+  .trending-section {
+    padding: 100px 20px;
+  }
+
+  .trending-container {
+    padding: 0;
   }
 }
 @media (max-width: 600px) {
