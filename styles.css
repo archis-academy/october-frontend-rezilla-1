@@ -7,7 +7,12 @@
   align-items: center;
   gap: 10px;
 }
-
+section {
+  padding: 0 72px;
+}
+header {
+  padding: 0 72px;
+}
 .frame-container {
   max-width: 1440px;
   width: 100%;
@@ -15,8 +20,7 @@
 }
 
 .navbar-container {
-  /* padding: 15px 72px; */
-  padding: 15px 0;
+  padding: 15px 72px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -879,6 +883,7 @@
 .property-listing-container {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 50px;
   overflow-x: auto; /* Taşma olduğunda yatay scroll (kaydırma çubuğu) çıkarır */
   margin-bottom: 100px;
@@ -1192,6 +1197,7 @@
   padding: 150px 72px;
 }
 .testimonitals-container {
+  gap: 30px;
   display: flex;
 }
 .testimonitals-content * {
@@ -1235,7 +1241,7 @@
   display: flex;
   flex-direction: column;
   gap: 30px; /* Slaytlar ve noktalar arası boşluk */
-  width: 100%;
+  min-width: 250px;
   max-width: 1120px; /* 3 kartı yanyana göstermek için geniş alan */
   position: relative;
 }
