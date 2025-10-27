@@ -970,7 +970,9 @@ header {
   color: rgba(0, 206, 58, 1);
 }
 .linear-image {
-  width: 100%;
+  min-width: 250px;
+  /* width: 100%; */
+  max-width: 340px;
   height: 340px;
 }
 .linear-image::before {
@@ -1435,6 +1437,9 @@ header {
   .testimonitals-container {
     display: block;
   }
+  section {
+    padding: 15px 36px;
+  }
   .footer-wrapper {
     padding: 30px;
   }
@@ -1676,6 +1681,9 @@ header {
   }
   .listing-section {
     padding: 30px;
+  }
+  .members-cards {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 @media (max-width: 368px) {
