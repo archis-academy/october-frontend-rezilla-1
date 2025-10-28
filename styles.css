@@ -174,7 +174,7 @@
 }
 .donec-div-bottom p {
   margin: 5px 0px;
-  color: #808080;
+  color: <#808080;
 }
 .donec-div-bottom {
   margin-left: 20px;
@@ -866,6 +866,61 @@
   color: rgba(43, 43, 43, 1);
   font-weight: 500;
 }
+
+/*partners-section start */
+.partners-section {
+  margin: 80px auto;
+  margin-bottom: 100px;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  gap: 30px;
+}
+
+.partners-section-head .ellipse {
+  position: absolute;
+  top: -40px;
+  left: 30px;
+}
+
+.title{
+  display: flex;
+  font-size: 16px;
+  justify-content: center;
+  color: #808080;
+  font-weight: 500;
+}
+
+.logos {
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 90px;
+  padding-top: 15px;
+}
+
+.logos img {
+  filter: grayscale(1);
+  width: 120px;
+  height: 41px;
+}
+
+
+
+/*partners-section end */
 .property-listing-container {
   display: flex;
   gap: 50px;
