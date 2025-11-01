@@ -1243,8 +1243,8 @@
   opacity: 0.6;
 }
 .testimonitals-section {
-  padding: 15px 72px;
-  margin: 100px 0;
+  /* padding: 15px 72px; */
+  margin: 100px auto;
 }
 .testimonitals-container {
   display: flex;
@@ -1482,7 +1482,9 @@
 }
 @media (max-width: 1024px) {
   .testimonitals-container {
-    display: block;
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 20px;
   }
   .footer-wrapper {
     padding: 30px;
