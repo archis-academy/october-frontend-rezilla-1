@@ -1116,14 +1116,14 @@
    margin: 0;
    color: #4361ee;
    font-size: 19.4px;
-   width: 626px;
-   height: 14px;
+
+    margin-bottom: 20px;
 }
 .title h2 {
    color: #2b2b2b;
    font-size: 39.8px;
-   width: 628px;
-   height: 28px;
+
+   margin: 0%;
 }
 .image-container {
    position: relative;
@@ -1835,6 +1835,12 @@
    }
 }
 @media (max-width: 600px) {
+  .title h2{
+    font-size: 32px;
+  }
+  .title p{
+    
+  }
    .blog-carousel-container {
       min-width: 250px;
    }
